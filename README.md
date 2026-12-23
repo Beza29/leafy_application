@@ -8,10 +8,6 @@ Leafy is a plant shop app built with **React Native** and **Expo**. You can brow
 
 Bezawit Asrat Ayalew
 
-## Author
-
-Bezawit Asrat Ayalew
-
 ## Screenshots
 
 | Onboarding | Welcome | Login |
