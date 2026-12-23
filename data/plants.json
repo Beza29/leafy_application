@@ -1,0 +1,168 @@
+[
+  {
+    "id": "1",
+    "name": "Rubber Plant",
+    "type": "indoor",
+    "price": 24.9,
+    "stock": 12,
+    "height": "60 cm",
+    "water": "Every 2 weeks",
+    "light": "Bright, indirect",
+    "image": "rubber-plant",
+    "description": "A bold, glossy-leaved plant that thrives in bright rooms and cleans the air.",
+    "care": "Wipe the leaves monthly and keep the soil lightly moist in summer.",
+    "rating": 4.7,
+    "reviews": [
+      {
+        "author": "Lina",
+        "rating": 5,
+        "comment": "Arrived healthy and already has a new leaf."
+      },
+      {
+        "author": "Marc",
+        "rating": 4,
+        "comment": "Beautiful, a bit bigger than expected."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Aloe Vera",
+    "type": "indoor",
+    "price": 12.5,
+    "stock": 30,
+    "height": "35 cm",
+    "water": "Every 2 weeks",
+    "light": "Bright, some direct sun",
+    "image": "aloe-vera",
+    "description": "A hardy succulent whose gel soothes sunburn. Almost impossible to kill.",
+    "care": "Let the soil dry completely between waterings.",
+    "rating": 4.8,
+    "reviews": [
+      {
+        "author": "Sofia",
+        "rating": 5,
+        "comment": "Perfect for my kitchen window."
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Bunny Cactus",
+    "type": "indoor",
+    "price": 9.9,
+    "stock": 0,
+    "height": "20 cm",
+    "water": "Every 3 weeks",
+    "light": "Full sun",
+    "image": "bunny-cactus",
+    "description": "A cute, fuzzy cactus with soft-looking pads. Great for sunny desks.",
+    "care": "Water sparingly and handle with gloves, the tiny spines irritate skin.",
+    "rating": 4.4,
+    "reviews": [
+      {
+        "author": "Yanis",
+        "rating": 4,
+        "comment": "Adorable but sold out fast!"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Snake Plant",
+    "type": "indoor",
+    "price": 19.9,
+    "stock": 18,
+    "height": "70 cm",
+    "water": "Every 2 weeks",
+    "light": "Low to bright",
+    "image": "snake-plant",
+    "description": "Upright, sculptural leaves. Tolerates low light and forgetful owners.",
+    "care": "Water only when the soil is dry; avoid soggy pots.",
+    "rating": 4.9,
+    "reviews": [
+      {
+        "author": "Emma",
+        "rating": 5,
+        "comment": "Survived my two-week holiday without a problem."
+      },
+      {
+        "author": "Karim",
+        "rating": 5,
+        "comment": "Looks great in the hallway."
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Echeveria",
+    "type": "indoor",
+    "price": 8.5,
+    "stock": 25,
+    "height": "12 cm",
+    "water": "Every 2 weeks",
+    "light": "Bright light",
+    "image": "echeveria",
+    "description": "A rosette-shaped succulent in soft blue-green tones.",
+    "care": "Water the soil, not the rosette, to avoid rot.",
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "Nora",
+        "rating": 4,
+        "comment": "Lovely colour, grows slowly."
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Lavender",
+    "type": "outdoor",
+    "price": 14.9,
+    "stock": 16,
+    "height": "45 cm",
+    "water": "Every 2 weeks",
+    "light": "Full sun",
+    "image": "lavender",
+    "description": "Fragrant purple spikes that attract bees and calm the mind.",
+    "care": "Prune after flowering and plant in well-drained soil.",
+    "rating": 4.6,
+    "reviews": [
+      { "author": "Hugo", "rating": 5, "comment": "My balcony smells amazing." }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Marigold",
+    "type": "outdoor",
+    "price": 6.9,
+    "stock": 40,
+    "height": "30 cm",
+    "water": "Every week",
+    "light": "Full sun",
+    "image": "marigold",
+    "description": "Cheerful orange flowers that keep garden pests away.",
+    "care": "Remove faded flowers to encourage new blooms.",
+    "rating": 4.3,
+    "reviews": [
+      { "author": "Ines", "rating": 4, "comment": "Bright and easy to grow." }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Rosemary",
+    "type": "outdoor",
+    "price": 10.9,
+    "stock": 22,
+    "height": "50 cm",
+    "water": "Every 2 weeks",
+    "light": "Full sun",
+    "image": "rosemary",
+    "description": "An aromatic herb for the kitchen and the garden.",
+    "care": "Let the soil dry between waterings and trim regularly.",
+    "rating": 4.7,
+    "reviews": [
+      { "author": "Paul", "rating": 5, "comment": "Great in roasted potatoes." }
+    ]
+  }
+]

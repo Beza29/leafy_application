@@ -1,0 +1,120 @@
+// Care profiles. "keywords" are searched inside the plant name.
+export const GENERAL = {
+  title: 'General houseplant',
+  light: 'Bright, indirect light',
+  water: 'When the top 2 cm of soil feel dry',
+  soil: 'Well-draining potting mix',
+  humidity: 'Average room humidity',
+  tips: [
+    'Check the soil with your finger before watering.',
+    'Make sure the pot has a drainage hole.',
+    'Turn the pot from time to time for even growth.',
+  ],
+};
+
+export const CARE_PROFILES = [
+  {
+    keywords: ['cactus', 'succulent', 'aloe', 'echeveria'],
+    title: 'Cactus and succulents',
+    light: 'Full sun, at least 6 hours',
+    water: 'Every 2 to 3 weeks; let the soil dry completely',
+    soil: 'Sandy, fast-draining cactus mix',
+    humidity: 'Low humidity is fine',
+    tips: [
+      'Never leave water in the saucer.',
+      'Water less in winter.',
+      'Rotate the pot each month for even growth.',
+    ],
+  },
+  {
+    keywords: ['monstera'],
+    title: 'Monstera',
+    light: 'Bright, indirect light',
+    water: 'Every 1 to 2 weeks, when the top 3 cm are dry',
+    soil: 'Rich, airy mix with bark or perlite',
+    humidity: 'Moderate to high',
+    tips: [
+      'Wipe the leaves to remove dust.',
+      'Give it a moss pole to climb.',
+      'Yellow leaves usually mean too much water.',
+    ],
+  },
+  {
+    keywords: ['fern'],
+    title: 'Fern',
+    light: 'Bright to medium indirect light',
+    water: 'Keep the soil lightly moist, about twice a week',
+    soil: 'Rich mix that holds moisture',
+    humidity: 'High: mist often or use a pebble tray',
+    tips: [
+      'Keep it away from heaters and drafts.',
+      'Brown tips mean the air is too dry.',
+      'Trim dead fronds at the base.',
+    ],
+  },
+  {
+    keywords: ['snake', 'sansevieria'],
+    title: 'Snake plant',
+    light: 'Low to bright indirect light',
+    water: 'Every 2 to 3 weeks',
+    soil: 'Well-draining cactus or potting mix',
+    humidity: 'Average, it tolerates dry air',
+    tips: [
+      'Avoid overwatering, it is the main danger.',
+      'Wipe the leaves now and then.',
+      'Repot only when the roots fill the pot.',
+    ],
+  },
+  {
+    keywords: ['orchid'],
+    title: 'Orchid',
+    light: 'Bright, indirect light',
+    water: 'Once a week: soak the roots, then drain',
+    soil: 'Orchid bark mix, not normal soil',
+    humidity: 'Moderate to high',
+    tips: [
+      'Never let the roots sit in water.',
+      'A clear pot helps you see the roots.',
+      'Water in the morning.',
+    ],
+  },
+  {
+    keywords: ['ficus', 'rubber'],
+    title: 'Ficus and rubber plant',
+    light: 'Bright, indirect light',
+    water: 'When the top 3 to 5 cm are dry',
+    soil: 'Well-draining potting mix',
+    humidity: 'Average',
+    tips: [
+      'It dislikes being moved, so choose a spot and keep it.',
+      'Dropping leaves point to a change in light or watering.',
+      'Wipe the leaves to keep them shiny.',
+    ],
+  },
+  {
+    keywords: ['pothos', 'philodendron', 'ivy'],
+    title: 'Trailing plants',
+    light: 'Medium to bright indirect light',
+    water: 'When the top 2 to 3 cm are dry',
+    soil: 'Standard potting mix',
+    humidity: 'Average',
+    tips: [
+      'Trim long vines to make it bushier.',
+      'Cuttings root easily in a glass of water.',
+      'Too little light makes the leaves smaller.',
+    ],
+  },
+  {
+    keywords: ['lily', 'spider', 'palm'],
+    title: 'Leafy indoor plants',
+    light: 'Medium to bright indirect light',
+    water: 'About once a week; keep the soil slightly moist',
+    soil: 'Rich, well-draining potting mix',
+    humidity: 'Moderate',
+    tips: [
+      'Droopy leaves are often a sign of thirst.',
+      'Brown tips can come from tap water or dry air.',
+      'Avoid cold drafts.',
+    ],
+  },
+];

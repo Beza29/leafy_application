@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "leafy_app",
+    "slug": "leafy_app",
+    "version": "1.0.0",
+    "scheme": "leafy",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"]
+  }
+}
